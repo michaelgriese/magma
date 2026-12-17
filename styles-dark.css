@@ -1,6 +1,8 @@
 body {
 	color: lightgray;
 	background-color: rgb(18, 20, 20);
+
+  font-size: clamp(1rem, 0.95rem + 0.25vw, 1.125rem);
 	max-width: 1200px;
 }
 
