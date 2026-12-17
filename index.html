@@ -1,14 +1,22 @@
 <html>
   <head>
 	<link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="styles-dark.css" media="(prefers-color-scheme: dark)">
+
     <title>Homepage</title>
   </head>
 
   <body>
-    <p>You've arrived at my website.</p>
+    <p>You've arrived at Michael Griese's website.</p>
     
-    <li><a href="mailto:mail@mjgriese.com">Contact</a></li>
+    <li><a href="mailto:mail@mjgriese.com">Contact</a><span> (mail@mjgriese.com)</span></li>
     <li><a href="about.html">About me</a></li>
     <li><a href="posts.html">Posts</a></li>
+    <li><a href="library.html">Library</a></li>
   </body>
+  
+  <footer>
+    <p>This website was last updated on <span id="last-updated"></span></p>
+    <script>document.getElementById('last-updated').textContent = new Date(document.lastModified).toLocaleString("en-US", { dateStyle: "long", timeStyle: "short" })</script>
+  </footer>
 </html>
