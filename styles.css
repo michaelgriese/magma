@@ -1,5 +1,7 @@
 body {
-  font-size: clamp(1rem, 0.95rem + 0.25vw, 1.125rem);
+	font-family: Georgia, 'Times New Roman', Times, serif;
+	font-size: clamp(1rem, 0.95rem + 0.25vw, 1.125rem);
+	text-align: justify;
 	max-width: 1200px;
 }
 

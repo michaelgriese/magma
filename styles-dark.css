@@ -2,11 +2,8 @@ body {
 	font-family: Georgia, 'Times New Roman', Times, serif;
     color: lightgray;
     font-size: clamp(1rem, 0.95rem + 0.25vw, 1.125rem);
-
     text-align: justify;
-
 	background-color: rgb(18, 20, 20);
-	
     max-width: 1200px;
 }
 
