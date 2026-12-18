@@ -9,14 +9,20 @@
   </head>
 
   <body>
-    <p>You've arrived at Michael Griese's website.</p>
     
-    <li><a href="about.html">About me</a></li>
-    <li><a href="posts.html">Posts</a></li>
-    <li><a href="library.html">Library</a></li>
+    <p>
+    <span>You've arrived at Michael Griese's website.</span>
+    <br><br>
+    <span>Check out my reading list: <a href="media.html">[go]</a> (disclaimer: also includes listening and watching)</span>
+    </p>
+    
   </body>
   
   <footer>
+    <li><a href="about.html">About me</a></li>
+    <li><a href="posts.html">Posts</a></li>
+    <li><a href="library.html">Library</a></li>
+
     <p>This website was last updated on <span id="last-updated"></span></p>
     <script>document.getElementById('last-updated').textContent = new Date(document.lastModified).toLocaleString("en-US", { dateStyle: "long", timeStyle: "short" })</script>
   </footer>
