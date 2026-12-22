@@ -1,10 +1,10 @@
 body {
 	font-family: Georgia, 'Times New Roman', Times, serif;
-    color: lightgray;
-    font-size: clamp(1rem, 0.95rem + 0.25vw, 1.125rem);
-    text-align: justify;
-	background-color: rgb(18, 20, 20);
-    max-width: 1200px;
+  color: lightgray;
+  font-size: clamp(1rem, 0.95rem + 0.25vw, 1.125rem);
+  text-align: justify;
+  background-color: rgb(18, 20, 20);
+  max-width: 1000px;
 }
 
 a, a:visited {
@@ -13,4 +13,8 @@ a, a:visited {
 
 li {
 	list-style-type: none;
+}
+
+footer {
+  padding-top: 1rem;
 }

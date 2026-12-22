@@ -12,3 +12,11 @@ a, a:visited {
 li {
 	list-style-type: none;
 }
+
+header {
+  padding-bottom: 1em;
+}
+
+footer {
+  padding-top: 1em;
+}
